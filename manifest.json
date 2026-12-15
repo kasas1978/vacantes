@@ -1,6 +1,6 @@
 {
- "name": "APPFAS",
- "short_name": "APPFAS",
+ "name": "VACANTES",
+ "short_name": "VACANTES",
  "start_url": "./index.html",
  "scope": "./",
  "display": "standalone",
