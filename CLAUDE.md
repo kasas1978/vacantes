@@ -30,6 +30,13 @@ PWA estática sin dependencias sobre vacantes y destinos militares: `index.html`
 ## Versión
 - Sube `VERSION` en `index.html` y `vacantes-vN` en `sw.js`.
 
+## Lista de control (no repetir cotejos)
+- Antes de decir que algo está bien, mal o pendiente, ejecuta `python3 control.py` y responde con eso. `CONTROL.md` dice qué se revisó, contra qué y cuándo.
+- Revisa solo lo que el programa marque (texto cambiado, norma cambiada, sin revisar) o lo que alguien avise. No vuelvas a cotejar el resto ni pidas al propietario documentos ya usados.
+- Después de cotejar un apartado cambiado: `python3 control.py --revisado CLAVE "qué se comprobó"`. Nunca lo apuntes sin haberlo comprobado. Si cambia el BOE, primero `leyes.json` y la explicación, y luego `--boe-revisado NORMA`.
+- Ejecútalo antes de cada publicación. «Al día» significa sin cambios desde su revisión, no que sea imposible un error.
+- Pantalla, función o norma nueva: el programa avisa de que no está en la lista. Añádela a `apartados` en `control.json` (o a `no_es_contenido` si es solo funcionamiento). Estos archivos no forman parte de la app: no van en `sw.js` ni suben versión.
+
 ## Texto de las normas (v3.0, vacantes-v19, 23/12/2026)
 - `leyes.json`: texto literal. RD 456/2011 entero (cotejado con el BOE), Orden Ministerial 76/2011 entera (BOD 211 de 28/10/2011; el anexo va descrito, con enlace al PDF oficial), transitorias de los RD 484/2025, 852/2022 y 577/2017, y artículos citados de otras leyes. Anclas del reglamento: `a1`…`a31`, `a2-2` = 27 bis, `a2-3` = 27 ter.
 - El art. 19 de la OM 76/2011 (añadido por la OM 12/2013) está copiado de la guía oficial de conciliación de Defensa: falta cotejarlo con su boletín.
